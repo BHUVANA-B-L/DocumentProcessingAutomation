@@ -1,0 +1,6 @@
+{
+  "Name": "InvoicesExtraction document processing automation 2",
+  "ProjectType": "Process",
+  "Description": "",
+  "MainFile": "Main.xaml"
+}
